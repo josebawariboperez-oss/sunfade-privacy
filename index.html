@@ -73,7 +73,7 @@
     <div class="wordmark">SunFade</div>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: May 13, 2026</p>
+    <p class="updated">Last updated: June 1, 2026</p>
 
     <p>SunFade ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use the SunFade mobile application.</p>
 
@@ -83,7 +83,7 @@
       <li><strong>Skin profile data</strong> — skin type, tone, spot type, goals, and routine preferences you provide during onboarding or in your profile.</li>
       <li><strong>Photos</strong> — weekly progress photos you take within the app. These are stored locally on your device using Expo FileSystem and are not uploaded to our servers.</li>
       <li><strong>Routine and check-in data</strong> — your daily routine completions, streaks, and weekly check-in responses. Stored locally on your device.</li>
-      <li><strong>AI conversation data</strong> — questions you submit to Ask SunFade are sent to our backend to generate responses. We do not permanently store your questions or the AI responses.</li>
+      <li><strong>AI conversation data</strong> — when you use the Ask SunFade feature, the following data is sent to Anthropic's servers to generate your response: (a) your skin profile (skin type, spot type, goals, and other assessment answers), (b) your chat messages, and (c) any insights you have saved to your profile. This data is transmitted solely to generate your personalized response and is not retained after the response is delivered. Your explicit consent is requested the first time you use this feature.</li>
       <li><strong>Subscription data</strong> — managed by RevenueCat. We receive anonymized subscription status information. We do not store payment details.</li>
     </ul>
 
@@ -99,22 +99,37 @@
     <p>Your photos and personal skin data are stored <strong>locally on your device</strong> using AsyncStorage and Expo FileSystem. They are not uploaded to or stored on our servers.</p>
     <p>AI queries are processed through our backend (hosted on Railway) and the Anthropic Claude API. Queries are not retained after the response is delivered.</p>
 
-    <h2>4. Third-Party Services</h2>
+    <h2>4. Third-Party AI Service — Anthropic</h2>
+    <p>The Ask SunFade feature is powered by Claude AI, operated by Anthropic, PBC. Before using this feature, you are asked for explicit consent inside the app. If you decline, no data is sent and the feature is unavailable.</p>
+    <p><strong>Data sent to Anthropic:</strong></p>
     <ul>
-      <li><strong>Anthropic</strong> — powers the Ask SunFade AI advisor and photo analysis. <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic Privacy Policy</a></li>
+      <li>Your skin profile (skin type, spot type, main goal, and assessment answers)</li>
+      <li>Your chat messages within Ask SunFade</li>
+      <li>Insights you have saved to your profile</li>
+    </ul>
+    <p><strong>How Anthropic uses this data:</strong></p>
+    <ul>
+      <li>Data is processed solely to generate your AI response.</li>
+      <li>Your data is <strong>not</strong> used to train Anthropic's AI models. SunFade uses Anthropic's API, which operates under a data processing agreement that prohibits training on customer data.</li>
+      <li>Data is not retained by Anthropic beyond the processing of each request.</li>
+    </ul>
+    <p>For more information: <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic Privacy Policy</a></p>
+
+    <h2>5. Other Third-Party Services</h2>
+    <ul>
       <li><strong>RevenueCat</strong> — manages subscriptions and in-app purchases. <a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a></li>
     </ul>
 
-    <h2>5. Data Sharing</h2>
+    <h2>6. Data Sharing</h2>
     <p>We do not sell, trade, or share your personal information with third parties except as described in this policy (Anthropic for AI processing, RevenueCat for subscriptions).</p>
 
-    <h2>6. Children's Privacy</h2>
+    <h2>7. Children's Privacy</h2>
     <p>SunFade is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13.</p>
 
-    <h2>7. Your Rights</h2>
+    <h2>8. Your Rights</h2>
     <p>Since your data is stored locally on your device, you can delete it at any time by uninstalling the app. For any questions about data related to AI queries or subscriptions, contact us at the email below.</p>
 
-    <h2 id="data-deletion">8. Account and Data Deletion</h2>
+    <h2 id="data-deletion">9. Account and Data Deletion</h2>
     <p>You can request deletion of your account and all associated data at any time. Here is what gets deleted and how:</p>
     <ul>
       <li><strong>Local data</strong> (skin profile, photos, routines, check-ins) — deleted immediately when you uninstall the app or clear app data from your device settings.</li>
@@ -123,10 +138,10 @@
     </ul>
     <p>To request full account and data deletion, email us at <a href="mailto:josebawariboperez@gmail.com">josebawariboperez@gmail.com</a> with the subject line <strong>"Data Deletion Request — SunFade"</strong>. We will process your request within 30 days.</p>
 
-    <h2>9. Changes to This Policy</h2>
+    <h2>10. Changes to This Policy</h2>
     <p>We may update this Privacy Policy from time to time. We will notify you of significant changes through the app. The "last updated" date at the top of this page reflects the most recent revision.</p>
 
-    <h2>10. Contact</h2>
+    <h2>11. Contact</h2>
     <p>If you have any questions about this Privacy Policy, contact us at:<br>
     <a href="mailto:josebawariboperez@gmail.com">josebawariboperez@gmail.com</a></p>
 
